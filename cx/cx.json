@@ -3,20 +3,20 @@
   "base_date": "2022-01-07",
   "base_level": 1,
   "unit": "USD per CX",
-  "date": "2027-01-01",
-  "level": 1.2884,
+  "date": "2027-01-02",
+  "level": 1.2875,
   "twap_days": 365,
   "rebalance": "daily",
   "death_rule": "a leg leaves the basket the day its trailing average closes below 10% of its peak trailing average since the base date; weight pro rata to the rest; never returns",
   "legs": [
-    {"ticker": "BTC", "group": "crypto", "weight_bp": 2000, "live_weight_bp": 2000, "unit": "BTC", "fix": 71158.885232, "holds": 0.00000362, "of_peak_bp": 6930, "alive": true, "source": "Coinbase BTC-USD daily close", "coverage": "2021-01-07 … 2027-01-01 (2186 observations)"},
-    {"ticker": "ETH", "group": "crypto", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "ETH", "fix": 2140.001808, "holds": 0.00009030, "of_peak_bp": 6710, "alive": true, "source": "Coinbase ETH-USD daily close", "coverage": "2021-01-07 … 2027-01-01 (2186 observations)"},
-    {"ticker": "CNY", "group": "fiat", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "CNY", "fix": 0.147390, "holds": 1.31121294, "of_peak_bp": 9444, "alive": true, "source": "ECB reference rate via Frankfurter", "coverage": "2021-01-07 … 2026-12-31 (1534 observations)"},
-    {"ticker": "USD", "group": "fiat", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "USD", "fix": 1.000000, "holds": 0.19326096, "of_peak_bp": 10000, "alive": true, "source": "quote currency, fixed at 1", "coverage": "2021-01-07 … 2021-01-07 (1 observations)"},
-    {"ticker": "GOLD", "group": "elements", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "troy oz", "fix": 4367.947465, "holds": 0.00004424, "of_peak_bp": 9804, "alive": true, "source": "PAXG-USD daily close, Yahoo Finance (one token = one troy ounce; LBMA PM fix as fallback)", "coverage": "2021-01-01 … 2027-01-01 (2192 observations)"},
-    {"ticker": "CU", "group": "elements", "weight_bp": 1000, "live_weight_bp": 1000, "unit": "tonne", "fix": 13461.782679, "holds": 0.00000957, "of_peak_bp": 10000, "alive": true, "source": "IMF global copper price via FRED (monthly)", "coverage": "1992-01-01 … 2026-11-01 (419 observations)"},
-    {"ticker": "OIL", "group": "elements", "weight_bp": 500, "live_weight_bp": 500, "unit": "bbl", "fix": 96.271260, "holds": 0.00066915, "of_peak_bp": 9532, "alive": true, "source": "Brent Europe spot via FRED (daily)", "coverage": "1987-05-20 … 2026-12-29 (9160 observations)"},
-    {"ticker": "UX", "group": "elements", "weight_bp": 500, "live_weight_bp": 500, "unit": "lb U3O8", "fix": 70.790438, "holds": 0.00091001, "of_peak_bp": 10000, "alive": true, "source": "IMF uranium price via FRED (monthly)", "coverage": "1992-01-01 … 2026-11-01 (419 observations)"}
+    {"ticker": "BTC", "group": "crypto", "weight_bp": 2000, "live_weight_bp": 2000, "unit": "BTC", "fix": 71036.516904, "holds": 0.00000362, "of_peak_bp": 6918, "alive": true, "source": "Coinbase BTC-USD daily close", "coverage": "2021-01-07 … 2027-01-02 (2187 observations)"},
+    {"ticker": "ETH", "group": "crypto", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "ETH", "fix": 2135.451890, "holds": 0.00009044, "of_peak_bp": 6696, "alive": true, "source": "Coinbase ETH-USD daily close", "coverage": "2021-01-07 … 2027-01-02 (2187 observations)"},
+    {"ticker": "CNY", "group": "fiat", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "CNY", "fix": 0.147410, "holds": 1.31015970, "of_peak_bp": 9446, "alive": true, "source": "ECB reference rate via Frankfurter", "coverage": "2021-01-07 … 2026-12-31 (1534 observations)"},
+    {"ticker": "USD", "group": "fiat", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "USD", "fix": 1.000000, "holds": 0.19313091, "of_peak_bp": 10000, "alive": true, "source": "quote currency, fixed at 1", "coverage": "2021-01-07 … 2021-01-07 (1 observations)"},
+    {"ticker": "GOLD", "group": "elements", "weight_bp": 1500, "live_weight_bp": 1500, "unit": "troy oz", "fix": 4365.734118, "holds": 0.00004423, "of_peak_bp": 9799, "alive": true, "source": "PAXG-USD daily close, Yahoo Finance (one token = one troy ounce; LBMA PM fix as fallback)", "coverage": "2021-01-02 … 2027-01-02 (2192 observations)"},
+    {"ticker": "CU", "group": "elements", "weight_bp": 1000, "live_weight_bp": 1000, "unit": "tonne", "fix": 13462.116792, "holds": 0.00000956, "of_peak_bp": 10000, "alive": true, "source": "IMF global copper price via FRED (monthly)", "coverage": "1992-01-01 … 2026-11-01 (419 observations)"},
+    {"ticker": "OIL", "group": "elements", "weight_bp": 500, "live_weight_bp": 500, "unit": "bbl", "fix": 96.342794, "holds": 0.00066820, "of_peak_bp": 9539, "alive": true, "source": "Brent Europe spot via FRED (daily)", "coverage": "1987-05-20 … 2026-12-29 (9160 observations)"},
+    {"ticker": "UX", "group": "elements", "weight_bp": 500, "live_weight_bp": 500, "unit": "lb U3O8", "fix": 70.799997, "holds": 0.00090927, "of_peak_bp": 10000, "alive": true, "source": "IMF uranium price via FRED (monthly)", "coverage": "1992-01-01 … 2026-11-01 (419 observations)"}
   ],
   "deaths": [],
   "history": [
@@ -280,6 +280,6 @@
     ["2026-12-11", 1.3033],
     ["2026-12-18", 1.2982],
     ["2026-12-25", 1.2933],
-    ["2027-01-01", 1.2884]
+    ["2027-01-01", 1.2883]
   ]
 }
